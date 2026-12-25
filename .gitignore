@@ -1,0 +1,10 @@
+# Your WiFi password and API keys / WiFi şifren ve API anahtarların
+firmware/dragonbuddy/secrets.h
+# Runtime files written by pc_mic.py / pc_mic.py'nin çalışırken yazdığı dosyalar
+pc/.quota_state.json
+pc/.quota_state.json.tmp
+pc/.release_serial
+pc/last_recording.wav
+pc/serial_log.txt*
+__pycache__/
+*.pyc
